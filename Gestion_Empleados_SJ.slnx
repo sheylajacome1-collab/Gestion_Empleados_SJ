@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Gestion_Empleados_SJ.Api/Gestion_Empleados_SJ.Api.csproj" />
+  <Project Path="Gestion_Empleados_SJ.Application/Gestion_Empleados_SJ.Application.csproj" />
+  <Project Path="Gestion_Empleados_SJ.Domain/Gestion_Empleados_SJ.Domain.csproj" />
+  <Project Path="Gestion_Empleados_SJ.Infraestructure/Gestion_Empleados_SJ.Infraestructure.csproj" />
+</Solution>
